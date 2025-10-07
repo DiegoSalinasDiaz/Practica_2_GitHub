@@ -1,7 +1,7 @@
 # COMANDOS BÁSICOS DE GIT
 # Taller – Git & GitHub (flujo individual, sin ramas)
-Nombre:
-Matrícula:
+Nombre:Diego Salinas Díaz
+Matrícula:2242041294
 
 ====================================================================
 0) AYUDA RÁPIDA (para cuando te trabes)
